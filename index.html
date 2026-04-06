@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+    <div>
+    <h1> Parquímetro SalvaGuarda </h1>
+    <h3> Aqui tem o melhor preço e a melhor segurança para o seu veiculo </h3>
+    <input id="placa" type="text" placeholder="Digite a placa do veículo">
+    
+    <button onclick="adicionar()"> Registrar Entrada </button>
+    <button onclick="home()"> Registrar Saida </button>
+    
+    
+    <p id="entrada"></p>
+    <p id="valor"></p>
+    <p id="mensagem"></p>
+    <p id="info"></p>
+     
+    <section>
+        <button onclick="Abrir()"> Valores </button>
+    </section>
+    <dialog>
+        <h3> Tabela de preços </h3>
+        <ul>  
+            <li> ficando menos ou 30 minutos você irá pagar 1,00 real </li> 
+            <li> ficando menos ou 60 minutos você irá pagar 1,75  </li> 
+            <li> ficando 120 minutos você irá pagar 3,00 </li>
+            <li> 120 minutos é o limite </li>  
+        </ul>
+        <button onclick="buttonClose()"> Entendi </button>
+    </dialog> 
+    </div>
+    
+
+    <script src = "script.js"></script>
+</body>
+
+
+</html>
+

@@ -1,0 +1,67 @@
+body {
+   background-image: url(estacionamento.jpg); 
+    
+    background-size: cover;        /* ocupa toda a tela */
+    background-repeat: no-repeat;  /* não repete */
+    text-align: center;
+    margin-top: 100px;
+    
+}
+
+dialog {
+    
+    border-radius: 40px;
+    padding: 20px;
+    align-self: center;
+}
+
+input {
+     border-radius: 10px;
+    box-shadow: 20 15px 30px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    
+    padding-right: 200px;
+    align-self: center;
+
+}
+div button {
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    align-self: center;
+}
+
+section button {
+     margin-top: 10px;
+    border-radius: 10px;
+
+    align-self: center;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+    font-weight:bold ;
+}
+div h3 {
+    color: rgb(0, 0, 0);
+    font-weight:bold ;
+}
+
+p {
+    color: rgb(0, 0, 0);
+    font-weight:bold ;
+}
+
+div { 
+    contain: content;
+    background-color: rgba(255, 255, 255, 0.7); /* branco com transparência */
+    height: 350px;
+    width: 700px;
+    align-self: center;
+    text-align: center;
+    margin-left: 270px;
+    border-radius: 10px;
+    
+    
+
+}
